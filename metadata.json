@@ -1,0 +1,6 @@
+{
+  "name": "P2P Mesh Share",
+  "description": "Decentralized peer-to-peer mesh client for encrypted internet tunneling, host discovery, and real-time media sharing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

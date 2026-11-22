@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">P2P Mesh Share</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_shared_space">Shared Space</string>
+    <string name="nav_network">Network</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Role Selection -->
+    <string name="role_select_title">Choose Mesh Role</string>
+    <string name="role_select_subtitle">Operate as a decentralized exit Host or connect as an encrypted Peer over WebRTC / P2P tunnels.</string>
+    <string name="role_host_title">Host Node</string>
+    <string name="role_host_subtitle">Share internet bandwidth &amp; broadcast local photos, videos, and MP3s to trusted peers.</string>
+    <string name="role_peer_title">Peer Client</string>
+    <string name="role_peer_subtitle">Discover hosts, establish a local VPN tunnel, and stream or download shared media.</string>
+
+    <!-- Home & Discovery -->
+    <string name="share_internet_label">Share Internet</string>
+    <string name="connect_to_internet">Connect to Internet</string>
+    <string name="disconnect_tunnel">Disconnect Tunnel</string>
+    <string name="scan_qr_code">Scan QR Code</string>
+    <string name="show_host_qr">Show Session QR</string>
+    <string name="available_hosts_title">P2P Host Discovery</string>
+    <string name="refresh_discovery">Scan Mesh</string>
+
+    <!-- Shared Space -->
+    <string name="shared_space_host_subtitle">Select local photos, videos, or MP3 audio files to broadcast over the mesh.</string>
+    <string name="shared_space_peer_subtitle">Real-time media index streamed from the connected Host node.</string>
+    <string name="add_visual_media">Add Photos / Videos</string>
+    <string name="add_audio_media">Add MP3 Audio</string>
+    <string name="download_media">Download</string>
+    <string name="saved_locally">Saved</string>
+    <string name="downloads_blocked">Blocked by Host</string>
+
+    <!-- Network Admin -->
+    <string name="network_admin_title">Network Admin</string>
+    <string name="active_peers_title">Active Connected Peers</string>
+    <string name="allow_internet_access">Allow Internet Access</string>
+    <string name="allow_media_downloads">Allow Media Downloads</string>
+    <string name="kick_peer">Kick Peer</string>
+
+    <!-- VPN Notification -->
+    <string name="vpn_notif_channel_name">P2P Mesh Tunnel</string>
+    <string name="vpn_notif_channel_desc">Persistent status notification for active P2P VPN tunnel and internet sharing.</string>
+</resources>
